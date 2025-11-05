@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guestbook</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
+    form { margin-bottom: 30px; }
+    input, textarea { width: 100%; padding: 8px; margin-bottom: 10px; }
+    button { padding: 10px 20px; background: #0070f3; color: white; border: none; cursor: pointer; }
+    .entry { border-bottom: 1px solid #eee; padding: 10px 0; }
+  </style>
+</head>
+<body>
+  <h1>Guestbook</h1>
+
+  <form id="entryForm">
+    <input type="text" id="name" placeholder="Your name" required />
+    <textarea id="message" placeholder="Your message" rows="3" required></textarea>
+    <button type="submit">Add Entry</button>
+  </form>
+
+  <div id="entries"></div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
